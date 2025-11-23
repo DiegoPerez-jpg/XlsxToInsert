@@ -1,0 +1,5 @@
+module-info.class
+com\mycompany\xmltoinserts\SecondaryController.class
+com\mycompany\xmltoinserts\App.class
+com\mycompany\xmltoinserts\Components\FileDropZone.class
+com\mycompany\xmltoinserts\PrimaryController.class
